@@ -1,4 +1,5 @@
 AWS Linux Administration
+
 Sobre o projeto
 Este projeto documenta atividades práticas realizadas em uma instância Amazon EC2 com Amazon Linux, abordando administração de sistemas, monitoramento de recursos, gerenciamento de serviços, análise de logs e manutenção de pacotes.
 
@@ -52,6 +53,7 @@ Service Administration
 Log Analysis
 Troubleshooting
 System Maintenance
+
 Evidências
 1. Acesso Remoto Seguro via SSH
 Foi estabelecida conexão segura com uma instância Amazon EC2 utilizando autenticação baseada em chave privada (.ppk) através do protocolo SSH.
